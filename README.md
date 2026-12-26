@@ -50,7 +50,7 @@ Any modern browser with Canvas and Web Audio API support: Chrome, Firefox, Safar
 
 ## License
 
-MIT
+Apache 2.0 with the Commons Clause: free to use, change and share, but not to sell. See [LICENSE](LICENSE).
 
 ## Security
 
